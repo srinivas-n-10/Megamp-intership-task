@@ -1,0 +1,40 @@
+Megamp Internship — Technical Task Notes
+==========================================
+
+1. What I Would Add With More Time
+----------------------------------
+- Backend API & Persistence:
+  Wire the dashboard to the REST API and PostgreSQL database described in
+  proposal.pdf so claim updates persist across users, enforce role-based
+  permissions (Support, Inspector, Manager, Admin), and record an immutable
+  audit trail in claim_events.
+
+- Claim Detail Drawer & Mandatory Decision Notes:
+  Add a slide-over detail panel for each claim showing battery manufacturing/
+  warranty dates, technician bench-test readings (open-circuit voltage, internal
+  resistance, load-test results), photo attachments stored in object storage,
+  and a mandatory comment dialog when approving or rejecting a claim.
+
+- New Claim Intake & Serial Validation:
+  Provide a "New Claim" modal that validates Megamp serial numbers against the
+  battery registry before creating a record, preventing duplicate claims on the
+  same serial number.
+
+- SLA Tracking, QA Insights & CSV Export:
+  Highlight aging claims (e.g., claims in Inspection for > 5 days), add failure
+  breakdowns by battery model and city to spot batch-level quality issues, and
+  include one-click CSV export of the filtered table.
+
+- Automated Tests:
+  Add Playwright end-to-end tests covering search, status filtering, sorting,
+  and stage transitions (New -> Inspection -> Approved / Rejected) along with
+  accessibility audits.
+
+
+2. AI Tools Used
+----------------
+- Used Google Antigravity (Gemini) as an AI assistant to help structure the
+  single-file HTML/CSS/JS dashboard, generate realistic sample claim records,
+  and format the one-page backend proposal PDF.
+- Reviewed, tested, and verified the dashboard behavior, code clarity, and
+  one-page PDF layout directly in the browser before submission.
